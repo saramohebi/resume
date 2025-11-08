@@ -1,0 +1,22 @@
+
+div {
+    background-color: #757665e7;
+    border-radius: 0.9em;
+    padding: 0.3em;
+    padding-right: 1rem;
+    margin: 0.8em;
+    text-align:right ;
+    color: #fffdec;
+    height: 100%;
+    width: 100%;
+    gap: 20px 20px;
+}
+.box:hover{
+    cursor: pointer;
+        background-color: #757665;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+h2{
+    margin-right: 1rem
+}
