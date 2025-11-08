@@ -1,0 +1,26 @@
+nav{
+    background-color: #f0edcc;
+    border-radius: 0.2em;
+    display: flex;
+    padding: 0.4em;
+    gap: 0.3em;
+}
+nav a {
+    background-color: #02343f;
+    color: #f0edcc;
+    text-decoration: none;
+    padding: 0.4em;
+    border-radius: 0.3em;
+}
+nav a:hover{
+    background-color: #f0edcc;
+    color: #02343f;
+}
+section { 
+background-color: #f0edcc;
+padding: 0.5em;
+margin: 0.7em;
+border-radius: 0.2em;
+font-size: 16px;
+
+}
